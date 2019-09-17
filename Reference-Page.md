@@ -1,0 +1,5 @@
+* [node.js - Nodejs MySQL connection timeout - Stack Overflow](https://stackoverflow.com/questions/40808364/nodejs-mysql-connection-timeout/40808623)
+* [Node.js MySQL Tutorial – Codeforgeek](https://codeforgeek.com/nodejs-mysql-tutorial/)
+* [node.js - Nodejs (Express) connecting MySQL - Local and Remote connection different? - Stack Overflow](https://stackoverflow.com/questions/38039929/nodejs-express-connecting-mysql-local-and-remote-connection-different)
+* [在Node.js使用mysql模块时遇到的坑 - CNode技术社区](https://cnodejs.org/topic/516b77e86d382773064266df)
+* [javascript - Node JS mysql database disconnect - Stack Overflow](https://stackoverflow.com/questions/37385833/node-js-mysql-database-disconnect)
